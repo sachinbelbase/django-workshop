@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <!-- commmon css over here -->
+     <!-- custom css -->
+     <title>{% block title %}{% endblock %}</title>
+</head>
+
+<body>
+     <!-- header page   -->
+     {%include 'layouts/header.html' %}
+     <section>
+          <!-- body content -->
+          {% block content %}{% endblock %}
+     </section>
+     <!-- footer page -->
+     {%include 'layouts/footer.html' %}
+
+     <!-- custom js -->
+     {% block custom_js %}{% endblock %}
+</body>
+
+
+</html>

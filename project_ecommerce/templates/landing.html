@@ -1,0 +1,36 @@
+<!-- {% comment %} <!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>{{title}}</title>
+</head>
+     <section>
+          This is our Index page. Welcome to django Session.
+     </section>
+    Hello from django
+
+    <h2>{{context}}</h2>
+    <p>{{title}}</p>
+    <p>{{subtitle}}</p>
+    <p>{{message}}</p>
+    <p>&copy {{year}} SachinDada all Right Reserves</p>
+</body>
+</html> {% endcomment %} -->
+
+{% extends 'layouts/base.html' %}
+
+{% block title %}{{title}}{% endblock %}
+
+{% block content %}
+     <section>
+          This is our Index page. Welcome to django Session.
+     </section>
+    Hello from django
+
+    <h2>{{context}}</h2>
+    <p>{{title}}</p>
+    <p>{{subtitle}}</p>
+    <p>{{message}}</p>
+    <p>&copy {{year}} SachinDada all Right Reserves</p>
+{% endblock %}
