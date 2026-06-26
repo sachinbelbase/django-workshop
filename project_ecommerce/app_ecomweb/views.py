@@ -18,4 +18,4 @@ def about_page(request):
      return render(request, 'pages/about.html', context=context)
 
 def faq_page(request):
-     return HttpResponse('<h1>FAQ Page</h1>')
+     return render(request, 'pages/faq.html')

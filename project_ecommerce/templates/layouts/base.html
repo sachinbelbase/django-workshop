@@ -1,27 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-     <meta charset="UTF-8">
-     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <!-- commmon css over here -->
-     <!-- custom css -->
-     <title>{% block title %}{% endblock %}</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- commmon css over here -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- custom css -->
+    <title>{% block title %}{% endblock %}</title>
 </head>
-
 <body>
-     <!-- header page   -->
+    <!-- header page   -->
      {%include 'layouts/header.html' %}
-     <section>
-          <!-- body content -->
-          {% block content %}{% endblock %}
-     </section>
-     <!-- footer page -->
-     {%include 'layouts/footer.html' %}
+    <section class="container">
+        <!-- body content -->
+        {% block content %}{% endblock %}
+    </section>
+    <!-- footer page -->
+    {%include 'layouts/footer.html' %}
 
-     <!-- custom js -->
-     {% block custom_js %}{% endblock %}
+    <!-- custom js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    {% block custom_js %}{% endblock %}
 </body>
-
-
 </html>

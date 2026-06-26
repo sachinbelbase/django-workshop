@@ -1,25 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-     <meta charset="UTF-8">
-     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <title>About Page</title>
-</head>
-<body>
-     <section>
-          <h1>About us</h1>
-          <p>This is About Page for our Django Application.</p>
-          <hr>
-          <h4> 
-               <p>List of Sample Product</p>
-               {% for product in products %}
-               <ul type="dics">
-               <li>
-                    <h5>{{ product }}</h5>
-               </li>
-               </ul>
-               {% endfor %}
-          </h4>
-     </section>
-</body>
-</html>
+{% extends 'layouts/base.html' %}
+{% block title %} About Page {% endblock %}
+    <section> about page for our django project</section>
+    <h3>{{ title }}</h3>
+    <p> List of sample products: </p>
+    <h5>{% for product in products %}</h5>
+    <div> 
+        <h4>{{ products }}</h4>
+        
+    </div>
+    {% endfor %}
